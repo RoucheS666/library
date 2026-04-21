@@ -36,12 +36,12 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Регистрация — ЛИБРА</title>
+    <title>Регистрация — БИБЛИОТЕКА</title>
     <link rel="stylesheet" href="stylish.css">
 </head>
 <body class="auth-page">
     <div class="auth-container">
-        <a href="index.php" class="logo">ЛИБРА</a>
+        <a href="index.php" class="logo">БИБЛИОТЕКА</a>
         <h2>Создать аккаунт</h2>
         
         <?php if($error): ?>

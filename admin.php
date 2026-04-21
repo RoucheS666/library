@@ -72,7 +72,7 @@ $pending = $pdo->query("SELECT r.*, u.username, b.title as book_title
 
 <header class="header">
     <div class="container header__inner">
-        <a href="index.php" class="logo">ЛИБРА <span style="color:red">ADMIN</span></a>
+        <a href="index.php" class="logo">БИБЛИОТЕКА <span style="color:red">ADMIN</span></a>
         <div class="header__right">
             <span class="user-name">Панель управления</span>
             <a href="logout.php" class="btn btn--outline">Выйти</a>

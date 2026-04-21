@@ -23,7 +23,7 @@ $new_books = $pdo->query("SELECT * FROM books WHERE is_new = 1 LIMIT 4")->fetchA
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Либра — Читайте везде</title>
+    <title>Библиотека — Читайте везде</title>
     <link rel="stylesheet" href="stylish.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -32,7 +32,7 @@ $new_books = $pdo->query("SELECT * FROM books WHERE is_new = 1 LIMIT 4")->fetchA
 <header class="header">
     <div class="container header__inner">
         <div class="header__left">
-            <a href="index.php" class="logo">ЛИБРА</a>
+            <a href="index.php" class="logo">БИБЛИОТЕКА</a>
             <nav class="nav">
                 <a href="catalog.php" style="padding-right:20px;">Каталог</a>
                 <a href="reviews.php">Рецензии</a>
@@ -143,7 +143,7 @@ $new_books = $pdo->query("SELECT * FROM books WHERE is_new = 1 LIMIT 4")->fetchA
 <footer class="footer">
     <div class="container footer__inner">
         <div class="footer__brand">
-            <span class="logo">ЛИБРА</span>
+            <span class="logo">БИБЛИОТЕКА</span>
             <p>Умная библиотека для тех, кто растет.</p>
         </div>
         <div class="footer__links">
